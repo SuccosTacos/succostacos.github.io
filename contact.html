@@ -4,7 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Contact Us</title>
-    <link rel="icon" href="assets/img/logo_ascii_square.png" type="image/png" />
+    <link
+      rel="icon"
+      href="assets/brand/logo_ascii_square.png"
+      type="image/png"
+    />
 
     <link rel="stylesheet" href="css/style.css" />
   </head>
@@ -13,7 +17,7 @@
       <div class="wrap bar">
         <a class="brand" href="index.html">
           <img
-            src="assets/img/logo_ascii.png"
+            src="assets/brand/logo_ascii.png"
             alt=""
             style="width: 40px; height: auto"
           />
@@ -21,9 +25,10 @@
         >
         <nav class="header-nav" aria-label="Main Navigation">
           <ul>
-            <li><a href="index.html">Start</a></li>
             <li><a href="product.html">Product</a></li>
             <li><a href="about.html">About us</a></li>
+            <li><a href="license.html">License</a></li>
+
             <li><a href="contact.html" aria-current="page">Contact</a></li>
           </ul>
         </nav>
@@ -37,13 +42,12 @@
           [PLACEHOLDER] [Company name] GmbH, [Street], [Postcode] [City],
           Austria. [email], [phone]. Fictional details.
         </p>
+        <h2>Send a message</h2>
+        <p>Panopticon Is Here To Help.</p>
         <form id="contact-form">
-          <h2>Send a message (mock)</h2>
-          <p>Panopticon Is Here To Help.</p>
-
-          <label for="name">Name</label
+          <label for="name">Human Name*</label
           ><input id="name" name="name" autocomplete="name" required />
-          <label for="email">Email address</label
+          <label for="email">Email address*</label
           ><input
             id="email"
             name="email"
@@ -51,6 +55,8 @@
             autocomplete="email"
             required
           />
+          <label for="company">Company Name</label
+          ><input id="company" name="company" autocomplete="name" />
           <label for="topic">Topic</label
           ><select id="topic" name="topic">
             <option>Sales</option>
@@ -59,6 +65,8 @@
           </select>
           <label for="msg">Message</label
           ><textarea id="msg" name="msg" rows="6" required></textarea>
+          <p class="note">Fields marked with an asterisk (*) are required</p>
+
           <div class="actions">
             <button class="btn" type="submit">Send message</button>
           </div>
