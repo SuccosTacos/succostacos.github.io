@@ -1,5 +1,7 @@
 # succostacos.github.io
 
+###################### WIP Notes: ######################
+
 Fonts:
  Space Mono 
  Share Tech 
@@ -11,21 +13,8 @@ keeps them on schedule with reminders
 to not slack off
 more micromanagment
 
-
 All data is stored as weights in the AI model
 Runs locally as a dirstibuted system over your companies infastructure
-
-
-
-
-
-Employees:
-
-Idon Trustu
-Guy Stealsdater 
-Jakup Prices
-Bossis Son
-Hunt People
 
 links:
 
