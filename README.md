@@ -1,5 +1,8 @@
 # succostacos.github.io
 
+This website was partly created with the use of Claude Sonnet 5.5
+All texts are hand written with some use of machine translation from german to english.
+
 ###################### WIP Notes: ######################
 
 super Advanced AI system
@@ -18,27 +21,33 @@ functional
 performance
 anayltics
 
-links:
+add 'Media owner and publisher (§ 24 MedienG)' to impressum
 
-https://neocities.org/
+Nizza klassen:
+9 -> Computersoftware
+42 -> technologische Dienstleistungen
+35 -> Geschäftsführung, -organisation und -verwaltung
 
-https://feelingmachine.moe/
-
+Sources:
+https://www.patentamt.at/nizzaklassen
+https://euipo.europa.eu/ec2/classheadings
+https://www.bmf.gv.at/en/topics/taxation/vat-assessment-refund-n/supplying-in-austria/reverse-charge.html
+https://www.euipo.europa.eu/en/trade-marks/before-applying/types-of-trade-marks
 https://www.wko.at/wien/wirtschaftsrecht-gewerberecht/das-korrekte-website-impressum.pdf
-
-https://rose-engine.org/signalis/
-
-https://store.steampowered.com/app/1262350/SIGNALIS/
-
-https://www.ascii-magic.com/app
-
-https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Skycraper_China_-_panoramio.jpg/960px-Skycraper_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-
-https://www.versionmuseum.com/
-
+https://freesound.org/people/Erokia/sounds/426722
 https://fonts.google.com/
 
 
-https://web.archive.org/web/20240924020326/https://app.termly.io/policy-viewer/policy.html?policyUUID=ac8195d8-fe69-4d17-9420-08be363bdc13
+Other links:
 
-https://web.archive.org/web/20240924020252/https://app.termly.io/policy-viewer/policy.html?policyUUID=c66ff611-4613-482d-bae5-d6cdb362d1c6
+https://neocities.org/
+https://www.versionmuseum.com/
+https://www.ascii-magic.com/app
+
+System Shock
+Signalis
+Prey (2017)
+The Illuminae Files
+
+
+

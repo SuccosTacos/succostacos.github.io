@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cookies information</title>
+    <link
+      rel="icon"
+      href="assets/brand/logo_ascii_square.png"
+      type="image/png"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/brand/logo_ascii.png"
+            alt=""
+            style="width: 40px; height: auto"
+          />
+          <span>Panopticon</span></a
+        >
+        <nav class="header-nav" aria-label="Main Navigation">
+          <ul>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="license.html">License</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="wrap">
+        <div id="checkout-view">
+          <h1>Checkout</h1>
+          <h2>Package: <strong id="plan-name"></strong></h2>
+
+          <div id="checkout-layout" class="checkout">
+            <form
+              id="checkout-form"
+              novalidate
+              data-plans='{
+                "team": {"name": "Single Team", "price": 1500000, "min": 1, "max": 25}, 
+                "departement": {"name": "Departement", "price": 1100000, "min": 26, "max": 100}, 
+                "company": {"name": "Full Company", "price": 850000, "min": 101, "max": 5000}
+            }'
+            >
+              <fieldset>
+                <legend>Seats</legend>
+                <div class="field">
+                  <label for="seats">Number of seats*</label>
+                  <p class="hint" id="h-seats"></p>
+                  <input
+                    id="seats"
+                    name="seats"
+                    type="text"
+                    inputmode="numeric"
+                    step="10"
+                    value="1"
+                    required
+                    aria-describedby="h-seats err-seats"
+                  />
+                  <p class="error" id="err-seats"></p>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Company details</legend>
+                <div class="field">
+                  <label for="company">Company name*</label
+                  ><input
+                    id="company"
+                    name="company"
+                    type="text"
+                    autocomplete="organization"
+                    required
+                    aria-describedby="err-company"
+                  />
+                  <p class="error" id="err-company"></p>
+                </div>
+                <div class="field">
+                  <label for="vat">EU VAT ID (UID) </label>
+                  <p class="hint" id="h-vat">
+                    Required for orders from another EU country.
+                  </p>
+                  <input
+                    id="vat"
+                    name="vat"
+                    type="text"
+                    autocomplete="off"
+                    aria-describedby="h-vat err-vat"
+                  />
+                  <p class="error" id="err-vat"></p>
+                </div>
+                <div class="field">
+                  <label for="street">Street and house number *</label
+                  ><input
+                    id="street"
+                    name="street"
+                    type="text"
+                    autocomplete="street-address"
+                    required
+                    aria-describedby="err-street"
+                  />
+                  <p class="error" id="err-street"></p>
+                </div>
+                <div class="field">
+                  <label for="zip">Postcode*</label
+                  ><input
+                    id="zip"
+                    name="zip"
+                    type="text"
+                    autocomplete="postal-code"
+                    required
+                    aria-describedby="err-zip"
+                  />
+                  <p class="error" id="err-zip"></p>
+                </div>
+                <div class="field">
+                  <label for="city">City*</label
+                  ><input
+                    id="city"
+                    name="city"
+                    type="text"
+                    autocomplete="address-level2"
+                    required
+                    aria-describedby="err-city"
+                  />
+                  <p class="error" id="err-city"></p>
+                </div>
+                <div class="field">
+                  <label for="country">Country</label
+                  ><select id="country" name="country" autocomplete="country">
+                    <option value="AT" selected>Austria</option>
+                    <option value="EU">Another EU country</option>
+                    <option value="NON">Outside the EU</option>
+                  </select>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Contact person</legend>
+                <div class="field">
+                  <label for="contact">Human name*</label
+                  ><input
+                    id="contact"
+                    name="contact"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    aria-describedby="err-contact"
+                  />
+                  <p class="error" id="err-contact"></p>
+                </div>
+                <div class="field">
+                  <label for="email">Email address*</label>
+                  <p class="hint" id="h-email">
+                    The licence key is shown on screen in this mock. A real shop
+                    would email it.
+                  </p>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    aria-describedby="h-email err-email"
+                  />
+                  <p class="error" id="err-email"></p>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone number</label
+                  ><input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    autocomplete="tel"
+                    aria-describedby="err-phone"
+                  />
+                  <p class="error" id="err-phone"></p>
+                </div>
+              </fieldset>
+              <p class="note">
+                Fields marked with an asterisk (*) are required.
+              </p>
+
+              <fieldset>
+                <legend>Confirm</legend>
+                <p class="error" id="err-b2b"></p>
+                <label class="choice"
+                  ><input
+                    type="checkbox"
+                    name="terms"
+                    id="terms"
+                    required
+                    aria-describedby="err-terms"
+                  /><span
+                    >I accept the
+                    <a href="terms.html">terms and conditions</a> and the
+                    <a href="license.html">software licence</a>.</span
+                  ></label
+                >
+                <p class="error" id="err-terms"></p>
+              </fieldset>
+
+              <button type="submit" class="btn">Order</button>
+            </form>
+            <aside class="card" aria-labelledby="sum-h">
+              <h2 id="sum-h">Order summary</h2>
+              <table class="summary" id="summary-table">
+                <caption class="visually-hidden">
+                  Order summary
+                </caption>
+                <tbody>
+                  <tr>
+                    <th scope="row">Package</th>
+                    <td id="s-plan"></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Seats</th>
+                    <td id="s-seats"></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Net total</th>
+                    <td id="s-net"></td>
+                  </tr>
+                  <tr>
+                    <th scope="row" id="s-vat-label">VAT</th>
+                    <td id="s-vat"></td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="price" id="s-live" role="status"></p>
+              <p class="hint" id="s-note"></p>
+            </aside>
+          </div>
+        </div>
+
+        <section id="confirmation" hidden>
+          <h1 id="confirm-h" tabindex="-1">Order received</h1>
+          <p>
+            Thank you, <span id="c-company"></span>. Your order number is
+            <strong id="c-order"></strong>. Confirmation has been sent to
+            <span id="c-email"></span>
+          </p>
+          <h2>Checkout summary:</h2>
+          <div id="c-summary"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <nav aria-label="Legal">
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="media-credits.html">Media Credits</a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
+            <li><a href="cookies.html" aria-current="page">Cookies</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+          </ul>
+        </nav>
+        <p>
+          &copy; 2026 [Company name] GmbH (fictional). Satire project, not a
+          real product.
+        </p>
+      </div>
+    </footer>
+    <script src="js/main.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+  </body>
+</html>
