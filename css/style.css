@@ -114,6 +114,7 @@ h3{font-size:1.25rem}
 }
 
 .note{
+  font-family:var(--font-slim);
   font-size: 0.9rem;
 }
 
