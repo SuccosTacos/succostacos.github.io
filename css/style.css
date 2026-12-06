@@ -1,11 +1,9 @@
 /* Fonts: self-hosted, SIL OFL 1.1 (see assets/fonts and media-credits.html) */
 
 @font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2")}
 @font-face{font-family:"Jersey";font-weight: 600;font-display: swap;src: url("../assets/fonts/Jersey25-Regular.ttf") format("truetype")}
 @font-face{font-family:"SpaceMono";font-weight: 600;font-display: swap;src: url("../assets/fonts/SpaceMono-Regular.ttf") format("truetype")}
 @font-face{font-family:"SpaceGrotesk";font-weight: 600;font-display: swap;src: url("../assets/fonts/SpaceGrotesk-VariableFont_wght.ttf") format("truetype")}
-@font-face{font-family:"ShareTech";font-weight: 600;font-display: swap;src: url("../assets/fonts/ShareTech-Regular.ttf") format("truetype")}
 
 :root {
   /*fonts*/
@@ -13,7 +11,6 @@
   --font-main:"SpaceMono",system-ui,sans-serif;
   --font-bold:"SpaceGrotesk",system-ui,sans-serif;
   --font-slim:"Atkinson Hyperlegible",system-ui,sans-serif;
-  /* --font-bold:"ShareTech",system-ui,sans-serif;  */
 
   /*colors*/
   --color-surface: #000000;
