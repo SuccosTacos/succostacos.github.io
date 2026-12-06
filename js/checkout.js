@@ -86,6 +86,9 @@
       add("vat", "Enter your EU VAT ID for the reverse charge.");
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val("email")))
       add("email", "Enter an email address like name@company.example.");
+    if (!f.b2b.checked)
+      add("b2b", "Confirm that you are ordering as a business.");
+
     if (!f.terms.checked)
       add("terms", "Accept the terms and the licence to continue.");
     errs.sort((a, b) =>

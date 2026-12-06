@@ -47,7 +47,7 @@ html {
   font-size:112.5%;
   scroll-padding-top:6rem;
   scroll-padding-bottom:10rem;
-  background-image: url("../assets/img/circuits_1.png");
+  background-image: url("../assets/img/circuits_2.png");
 
   background-attachment: fixed;
 } 
@@ -99,6 +99,29 @@ main:focus {
   border-left:0.4rem solid var(--color-darker); padding-left:1rem;
 }
 
+.list-bullet ul{
+  list-style:disc;
+  margin:0;
+  padding-left: 2rem;
+  flex-wrap:wrap;
+
+}
+
+.name-h{
+  font-family: var(--font-heading);
+  font-size: inherit;
+  font-style: italic;
+}
+
+.name{
+  font-family: var(--font-bold);
+  font-size: inherit;
+  font-style: italic;
+}
+
+
+
+
 h1,h2,h3 {
   font-family:var(--font-heading);
   line-height:1.2;
@@ -121,11 +144,6 @@ h3{font-size:1.25rem}
 audio {
   width: 100%;
   max-width: 420px;
-}
-
-/* Chromium / Safari only; unsupported or different in Firefox */
-audio::-webkit-media-controls-panel {
-  background-color: #15ff00;
 }
 
 a{color:var(--link);text-underline-offset:.2em}

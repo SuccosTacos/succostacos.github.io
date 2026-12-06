@@ -36,12 +36,17 @@
 
     <main id="main">
       <div class="wrap">
-        <h1>Product</h1>
-        <h2>Pricing</h2>
+        <h1><span class="name-h">ArgOS</span> V.6.2.12</h1>
+        <p>
+          <span class="name">ArgOS</span> is currently only available on the
+          newest version 6.2.12. Because of an incident all older versions are
+          not available for sale anymore.
+        </p>
+        <h2 class="point">Pricing</h2>
 
         <p>
-          We offer a varity of pricing plans depending on your need. Contact our
-          sales team for more information at:
+          We offer a variety of pricing plans depending on your need. Contact
+          our sales team for more information at:
           <span style="font-family: var(--font-b)"> sales@panopticon.com </span>
         </p>
         <div class="grid">
@@ -54,13 +59,13 @@
             <a class="btn" href="checkout.html?plan=team"> Purchase </a>
           </article>
           <article class="card">
-            <h3>Departement</h3>
+            <h3>Department</h3>
             <p>20 to 100 seats</p>
             <p class="price">1,100,000 &euro;</p>
             <p class="hint">net per seat, excl. VAT</p>
 
             <ul></ul>
-            <a class="btn" href="checkout.html?plan=departement"> Purchase </a>
+            <a class="btn" href="checkout.html?plan=department"> Purchase </a>
           </article>
           <article class="card">
             <h3>Full Company</h3>
@@ -72,49 +77,38 @@
             <a class="btn" href="checkout.html?plan=company"> Purchase </a>
           </article>
         </div>
-        <h2>System requirements</h2>
-        <div class="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Component</th>
-                <th scope="col">Client</th>
-                <th scope="col">Dashboard</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Operating system</th>
-                <td>
-                  WinOS/Macdos <br />
-                  Rose SpaceSystems<br />
-                  HPL12
-                </td>
-                <td>
-                  Web-Browsers<br />
-                  Integrated Terminals A4(+) <br />
-                  Looking-Glass 98
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Memory</th>
-                <td>50+ Gbps per seat</td>
-                <td>n/a</td>
-              </tr>
-              <tr>
-                <th scope="row">Total compute</th>
-                <td>10+ TerraFlops</td>
-                <td>n/a</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <h2>Data handeling</h2>
-        <p>
-          Panopticon runs locally on a companies intranet by distributing its
-          processing power needs dynamically to all of the companies machines.
-          All collected data stays intern.
+        <p class="note">
+          Note: A seat refers to a single person monitored, the number of
+          machines accessible to him is not limited by this. Do not try to trick
+          him into monitoring more then the bought seats, he will notice.
         </p>
+
+        <h2 class="point">System requirements</h2>
+        <h3>Operating Systems and Dashboard</h3>
+        <div class="list-b">
+          <ul>
+            <li>WinOS/Macdos: K-Browser</li>
+            <li>Rose SpaceSystems: Integrated Terminals A4(+)</li>
+            <li>HPL12: Looking-Glass 98</li>
+          </ul>
+        </div>
+
+        <h3>Recommended Per Seat Speed:</h3>
+        <div class="list-b">
+          <ul>
+            <li>50+ Gbps down / 10+ Gbps up</li>
+          </ul>
+        </div>
+        <h3>Min complete Requirements :</h3>
+        <div class="list-b">
+          <ul>
+            <li>Architecture: 128-Bit compute</li>
+            <li>Compute: 10+ TerraFlops</li>
+            <li>Memory: 12+ TB HBM</li>
+            <li>Data flow: 5+ Tbps sustained</li>
+            <li>Electricity: ~5 GW</li>
+          </ul>
+        </div>
       </div>
     </main>
 
@@ -125,13 +119,12 @@
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="media-credits.html">Media Credits</a></li>
             <li><a href="accessibility.html">Accessibility</a></li>
-            <li><a href="cookies.html">Cookies</a></li>
             <li><a href="impressum.html">Impressum</a></li>
           </ul>
         </nav>
         <p>
-          &copy; 2026 [Company name] GmbH (fictional). Satire project, not a
-          real product.
+          &copy; 2026 Panopticon Technologies GmbH. Satire project, not a real
+          company.
         </p>
       </div>
     </footer>
